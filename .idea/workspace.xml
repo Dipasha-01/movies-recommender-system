@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6ef660e5-2827-496a-8c8a-7cbc70164830" name="Changes" comment="." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Dipasha-01&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Dipasha-01/movies-recommender-system.git&quot;,
+    &quot;accountId&quot;: &quot;6cec2e7d-71a7-4078-9ae1-5e0cd44dde2c&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/.venv/app.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0006244607424115" />
+      <entry key="MS500" value="1.3196467281324646" />
+      <entry key="S2" value="2.2411147599033994" />
+      <entry key="S5" value="2.6499297325331597" />
+      <entry key="S10" value="2.816244653996752" />
+      <entry key="S30" value="3.150429877434445" />
+      <entry key="S60" value="4.396235497266904" />
+      <entry key="M2" value="7.188644734188583" />
+      <entry key="M5" value="13.608815827039322" />
+      <entry key="M10" value="23.415440294974815" />
+      <entry key="M15" value="32.69725480311965" />
+      <entry key="M30" value="53.77372742815165" />
+      <entry key="H1" value="74.9113904372201" />
+      <entry key="H2" value="90.48298809180595" />
+      <entry key="H4" value="100.025098197881" />
+      <entry key="D1" value="109.06166435155404" />
+      <entry key="W1" value="110.72028437270185" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.285206461180546E-134" />
+      <entry key="S5" value="4.496125918844222E-54" />
+      <entry key="S10" value="2.1502945555425038E-27" />
+      <entry key="S30" value="1.7699363828538686E-9" />
+      <entry key="S60" value="6.77115938288847E-5" />
+      <entry key="M2" value="0.015155834274415894" />
+      <entry key="M5" value="0.47582970836392047" />
+      <entry key="M10" value="1.7107543731756163" />
+      <entry key="M15" value="2.72958902538698" />
+      <entry key="M30" value="4.527942210008334" />
+      <entry key="H1" value="5.959249487751489" />
+      <entry key="H2" value="6.885471713999561" />
+      <entry key="H4" value="7.416388832543333" />
+      <entry key="D1" value="7.89880108032845" />
+      <entry key="W1" value="7.985442975002415" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9465616959553552" />
+      <entry key="MS500" value="1.296272281392489" />
+      <entry key="S2" value="2.226782972170562" />
+      <entry key="S5" value="2.6427246268254687" />
+      <entry key="S10" value="2.8123421280377854" />
+      <entry key="S30" value="3.146734462000056" />
+      <entry key="S60" value="4.38693578331415" />
+      <entry key="M2" value="7.190763709386934" />
+      <entry key="M5" value="14.066448631783018" />
+      <entry key="M10" value="25.102308793013208" />
+      <entry key="M15" value="35.40264289760326" />
+      <entry key="M30" value="58.282311498124976" />
+      <entry key="H1" value="80.8581433112811" />
+      <entry key="H2" value="97.36132034313495" />
+      <entry key="H4" value="107.43766557884487" />
+      <entry key="D1" value="116.95979078548754" />
+      <entry key="W1" value="118.70563000683484" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FUYhBaGGwfFdRegHPX4tWQ1apY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/deepa/PycharmProjects/movies-recommender-system&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\deepa\PycharmProjects\movies-recommender-system" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6ef660e5-2827-496a-8c8a-7cbc70164830" name="Changes" comment="" />
+      <created>1782131232540</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782131232540</updated>
+      <workItem from="1782131233771" duration="216000" />
+      <workItem from="1782131689781" duration="166000" />
+      <workItem from="1782214207908" duration="4221000" />
+      <workItem from="1782219383569" duration="1690000" />
+    </task>
+    <task id="LOCAL-00001" summary="initial">
+      <option name="closed" value="true" />
+      <created>1782131835344</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782131835344</updated>
+    </task>
+    <task id="LOCAL-00002" summary="initial">
+      <option name="closed" value="true" />
+      <created>1782219212986</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1782219212986</updated>
+    </task>
+    <task id="LOCAL-00003" summary=".">
+      <option name="closed" value="true" />
+      <created>1782219421490</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1782219421490</updated>
+    </task>
+    <task id="LOCAL-00004" summary=".">
+      <option name="closed" value="true" />
+      <created>1782219456699</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1782219456699</updated>
+    </task>
+    <task id="LOCAL-00005" summary=".">
+      <option name="closed" value="true" />
+      <created>1782219554905</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1782219554905</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial" />
+    <MESSAGE value="." />
+    <MESSAGE value="midcommit." />
+    <option name="LAST_COMMIT_MESSAGE" value="midcommit." />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
